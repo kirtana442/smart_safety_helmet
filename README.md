@@ -1,1 +1,2 @@
 # smart_safety_helmet
+The smart safety helmet uses an Arduino Uno as the central controller. It integrates GPS, gas sensing, and IR detection to monitor worker safety. The GPS module provides location data which is processed using the Haversine formula to implement geofencing. If the worker leaves the allowed zone, the system triggers a buzzer and sends a Bluetooth alert. An IR sensor verifies if the helmet is worn, while a gas sensor detects hazardous gas levels. The Arduino continuously polls these sensors in the main loop and triggers alerts accordingly.
